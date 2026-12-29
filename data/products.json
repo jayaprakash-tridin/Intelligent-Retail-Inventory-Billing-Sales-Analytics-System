@@ -1,0 +1,86 @@
+[
+    {
+        "id": 101,
+        "name": "Rice",
+        "price": 60,
+        "stock": 98,
+        "type": "general"
+    },
+    {
+        "id": 102,
+        "name": "Sugar",
+        "price": 45,
+        "stock": 77,
+        "type": "general"
+    },
+    {
+        "id": 103,
+        "name": "Oil",
+        "price": 150,
+        "stock": 50,
+        "type": "general"
+    },
+    {
+        "id": 104,
+        "name": "Soap",
+        "price": 35,
+        "stock": 40,
+        "type": "general"
+    },
+    {
+        "id": 105,
+        "name": "Milk",
+        "price": 30,
+        "stock": 60,
+        "type": "general"
+    },
+    {
+        "id": 105,
+        "name": "Milk",
+        "price": 30.0,
+        "stock": 60,
+        "type": "general"
+    },
+    {
+        "id": 106,
+        "name": "Headphone",
+        "price": 100.0,
+        "stock": 50,
+        "type": "general"
+    },
+    {
+        "id": 107,
+        "name": "thumbils",
+        "price": 1000.0,
+        "stock": 5,
+        "type": "general"
+    },
+    {
+        "id": 101,
+        "name": "laptop",
+        "price": 45000.0,
+        "stock": 5,
+        "type": "physical"
+    },
+    {
+        "id": 108,
+        "name": "camera",
+        "price": 50000.0,
+        "stock": 10,
+        "type": "general"
+    },
+    {
+        "id": 109,
+        "name": "apple",
+        "price": 100.0,
+        "stock": 5,
+        "type": "physical"
+    },
+    {
+        "id": 110,
+        "name": "headset",
+        "price": 1500.0,
+        "stock": 40,
+        "type": "digital"
+    }
+]
